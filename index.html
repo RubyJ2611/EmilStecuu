@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Digital Atelier | Membangun Masa Depan Digital</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#f8f9fa",
+                    "surface-container-low": "#f3f4f5",
+                    "background": "#f8f9fa",
+                    "inverse-primary": "#b3c5ff",
+                    "inverse-surface": "#2e3132",
+                    "on-secondary": "#ffffff",
+                    "secondary-container": "#90efef",
+                    "on-secondary-fixed-variant": "#004f4f",
+                    "tertiary-container": "#cca830",
+                    "inverse-on-surface": "#f0f1f2",
+                    "primary": "#00113a",
+                    "tertiary": "#735c00",
+                    "surface-container-highest": "#e1e3e4",
+                    "surface-container-high": "#e7e8e9",
+                    "on-primary-container": "#758dd5",
+                    "on-primary": "#ffffff",
+                    "on-secondary-container": "#006e6e",
+                    "secondary-fixed": "#93f2f2",
+                    "on-tertiary-fixed-variant": "#574500",
+                    "tertiary-fixed": "#ffe088",
+                    "surface-variant": "#e1e3e4",
+                    "on-surface-variant": "#444650",
+                    "primary-container": "#002366",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed": "#dbe1ff",
+                    "on-background": "#191c1d",
+                    "surface-dim": "#d9dadb",
+                    "surface-tint": "#435b9f",
+                    "on-surface": "#191c1d",
+                    "on-tertiary-container": "#4f3e00",
+                    "primary-fixed-dim": "#b3c5ff",
+                    "on-primary-fixed": "#00174a",
+                    "surface-container": "#edeeef",
+                    "surface-bright": "#f8f9fa",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed-variant": "#2a4386",
+                    "secondary-fixed-dim": "#76d6d5",
+                    "outline-variant": "#c5c6d2",
+                    "tertiary-fixed-dim": "#e9c349",
+                    "secondary": "#006a6a",
+                    "outline": "#757682",
+                    "on-error": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-error-container": "#93000a",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed": "#002020",
+                    "on-tertiary-fixed": "#241a00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-xl transition-all duration-300 ease-in-out">
+<div class="max-w-7xl mx-auto px-8 flex justify-between items-center h-20">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-blue-900 text-3xl" data-icon="architecture">architecture</span>
+<span class="text-xl font-black text-blue-900 tracking-tighter uppercase font-headline">Digital Atelier</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-blue-900 font-bold border-b-2 border-blue-900 pb-1 font-headline text-sm uppercase tracking-wider" href="#">Beranda</a>
+<a class="text-slate-600 hover:text-blue-900 transition-colors font-headline text-sm uppercase tracking-wider" href="#tentang">Tentang</a>
+<a class="text-slate-600 hover:text-blue-900 transition-colors font-headline text-sm uppercase tracking-wider" href="#layanan">Layanan</a>
+<a class="text-slate-600 hover:text-blue-900 transition-colors font-headline text-sm uppercase tracking-wider" href="#portofolio">Portofolio</a>
+<a class="text-slate-600 hover:text-blue-900 transition-colors font-headline text-sm uppercase tracking-wider" href="#kontak">Kontak</a>
+</div>
+<button class="bg-primary hover:bg-primary-container text-on-primary px-6 py-2.5 rounded-xl font-bold transition-all duration-300 font-headline text-sm uppercase tracking-wider">
+                Hubungi Kami
+            </button>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[795px] flex items-center overflow-hidden px-8" id="beranda">
+<div class="max-w-7xl mx-auto w-full grid lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-7 z-10">
+<div class="inline-block px-4 py-1.5 mb-6 bg-secondary-container text-on-secondary-container rounded-full text-xs font-bold uppercase tracking-[0.2em]">
+                        Digital Innovation Studio
+                    </div>
+<h1 class="text-6xl md:text-8xl font-black font-headline text-primary tracking-tighter leading-[0.9] mb-8">
+                        Membangun <br/> <span class="bg-gradient-to-r from-primary via-secondary to-primary bg-clip-text text-transparent">Masa Depan</span> <br/> Digital
+                    </h1>
+<p class="text-xl text-on-surface-variant max-w-xl mb-10 leading-relaxed">
+                        Kami merancang dan mengembangkan pengalaman digital yang memadukan estetika kurasi dengan fungsionalitas mutakhir untuk bisnis yang visioner.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<a class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-10 py-5 rounded-xl font-bold text-lg hover:scale-[1.02] transition-transform flex items-center gap-2" href="#portofolio">
+                            Lihat Proyek Kami
+                            <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<a class="bg-surface-container-lowest text-primary px-10 py-5 rounded-xl font-bold text-lg border border-outline-variant/20 hover:bg-surface-container transition-colors" href="#tentang">
+                            Pelajari Selengkapnya
+                        </a>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="aspect-square rounded-[3rem] overflow-hidden rotate-3 hover:rotate-0 transition-transform duration-700 bg-surface-container-high">
+<img alt="Digital Workspace" class="w-full h-full object-cover" data-alt="Modern minimalist digital workspace with high-end laptop and abstract architectural design elements on a large screen in soft natural light" src="pap emil.jpeg"/>
+</div>
+<!-- Glassmorphism Card Overlay -->
+<div class="absolute -bottom-10 -left-10 p-8 rounded-xl bg-white/40 backdrop-blur-2xl border border-white/20 shadow-2xl hidden md:block max-w-[280px]">
+<div class="flex items-center gap-4 mb-4">
+<div class="w-12 h-12 bg-tertiary-fixed rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-on-tertiary-fixed" data-icon="verified">verified</span>
+</div>
+<div>
+<div class="text-2xl font-black text-primary">150+</div>
+<div class="text-xs uppercase font-bold tracking-widest opacity-60">Proyek Selesai</div>
+</div>
+</div>
+<p class="text-sm text-on-surface-variant italic">"Kualitas yang melampaui standar industri modern."</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Tentang Kami: Feature Reveal Pattern -->
+<section class="py-32 px-8 bg-surface-container-low" id="tentang">
+<div class="max-w-7xl mx-auto">
+<div class="grid lg:grid-cols-2 gap-24 items-center">
+<div class="relative order-2 lg:order-1">
+<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-2xl">
+<img alt="Office Space" class="w-full h-full object-cover" data-alt="Cinematic shot of a high-end architectural office interior with large glass windows and minimalist furniture at dusk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0bqAd3Flqqwg7Gom-VnLrDKMXssxhi5DztK5P5D8qGANmknd6kcBqDSzaIgxtO9tJdhjJx4QRre4-wd2XZEWJiqueT7jZI0FKZRtfSKAxYk7uGrnOG9NVZHcj2KEtCYySjGntWSiAJrR17L8yodC8CGn6kZd6L6kjZ1YvPIm7qnAdUtk91aDUMHbePQZEGKMRU_HNM5hyn_slXc6gRWVw_ChF4tfijyR0BaSLc1x_-IQUOQMEvC1wzNaG1BiumZnw1Ixpxh0OlVo"/>
+</div>
+<div class="absolute -right-12 top-1/4 w-2/3 aspect-video bg-primary-container rounded-xl overflow-hidden shadow-2xl border-4 border-surface p-1 hidden lg:block">
+<img alt="Team Collaboration" class="w-full h-full object-cover rounded-lg" data-alt="Diverse creative team collaborating around a large table with digital tablets and architectural blueprints in a bright studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhx-6UdFiv3Y93vzHFubDoSVZ0y5SvMUoifDmtZ6OgG3hszUuYoV8TEoc4a_jplJRrlxHSxLqiu8XNEU1tnYJ_OTYUG_0BcJbln4XUozpmwfHlYiBaXdNafppBYfHs2PFd9iqKviZwVmJ0dqonRaAeFk3AvjfZ74LtvR9G204Eo88eK03vJbqX57K5Fr2YAyUQEDcdBOsBKX0KnwCQoDZATP4VtGwurWXtUvKZn0i_7Hoc5c4V_IUg9zy0m07F8QhU9PTqzepU_rE"/>
+</div>
+</div>
+<div class="order-1 lg:order-2">
+<h2 class="text-sm font-bold text-secondary uppercase tracking-[0.3em] mb-4">Filosofi Kami</h2>
+<h3 class="text-5xl font-black font-headline text-primary mb-8 leading-tight">Kurasi Digital <br/> Tanpa Batas</h3>
+<div class="space-y-6 text-lg text-on-surface-variant leading-relaxed">
+<p>Digital Atelier lahir dari visi untuk menjembatani kesenjangan antara seni desain murni dan rekayasa perangkat lunak yang presisi. Kami tidak hanya membuat website; kami membangun identitas.</p>
+<div class="grid gap-8 mt-12">
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-tertiary text-4xl" data-icon="lightbulb">lightbulb</span>
+<div>
+<h4 class="font-bold text-primary text-xl mb-1">Visi</h4>
+<p>Menjadi mercusuar inovasi digital global yang mengedepankan estetika editorial dan performa tinggi.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="rocket_launch">rocket_launch</span>
+<div>
+<h4 class="font-bold text-primary text-xl mb-1">Misi</h4>
+<p>Memberdayakan bisnis melalui solusi teknologi bespoke yang dirancang khusus untuk pertumbuhan jangka panjang.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Layanan: Tonal Depth Cards -->
+<section class="py-32 px-8 bg-surface" id="layanan">
+<div class="max-w-7xl mx-auto text-center mb-24">
+<h2 class="text-sm font-bold text-tertiary uppercase tracking-[0.3em] mb-4">Layanan Unggulan</h2>
+<h3 class="text-5xl font-black font-headline text-primary">Solusi Terintegrasi</h3>
+</div>
+<div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-12">
+<!-- Card 1 -->
+<div class="group p-12 rounded-xl bg-surface-container transition-all duration-500 hover:bg-surface-container-lowest hover:shadow-[0px_12px_32px_rgba(25,28,29,0.06)]">
+<div class="w-16 h-16 rounded-xl bg-primary-container flex items-center justify-center mb-10 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="palette">palette</span>
+</div>
+<h4 class="text-2xl font-bold text-primary mb-4 font-headline">Desain UI/UX</h4>
+<p class="text-on-surface-variant leading-relaxed mb-8">Antarmuka pengguna yang intuitif dengan estetika modern yang disesuaikan dengan psikologi pengguna Anda.</p>
+<ul class="space-y-3">
+<li class="flex items-center gap-3 text-sm font-medium text-slate-500">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Wireframing &amp; Prototyping
+                        </li>
+<li class="flex items-center gap-3 text-sm font-medium text-slate-500">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> User Research
+                        </li>
+</ul>
+</div>
+<!-- Card 2 -->
+<div class="group p-12 rounded-xl bg-surface-container-high transition-all duration-500 hover:bg-surface-container-lowest hover:shadow-[0px_12px_32px_rgba(25,28,29,0.06)] relative overflow-hidden">
+<div class="w-16 h-16 rounded-xl bg-secondary flex items-center justify-center mb-10 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="code">code</span>
+</div>
+<h4 class="text-2xl font-bold text-primary mb-4 font-headline">Pengembangan Web</h4>
+<p class="text-on-surface-variant leading-relaxed mb-8">Situs web berperforma tinggi, responsif, dan aman menggunakan tumpukan teknologi modern terbaru.</p>
+<ul class="space-y-3">
+<li class="flex items-center gap-3 text-sm font-medium text-slate-500">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span> Full-stack Development
+                        </li>
+<li class="flex items-center gap-3 text-sm font-medium text-slate-500">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span> E-commerce Solutions
+                        </li>
+</ul>
+</div>
+<!-- Card 3 -->
+<div class="group p-12 rounded-xl bg-surface-container transition-all duration-500 hover:bg-surface-container-lowest hover:shadow-[0px_12px_32px_rgba(25,28,29,0.06)]">
+<div class="w-16 h-16 rounded-xl bg-tertiary flex items-center justify-center mb-10 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="insights">insights</span>
+</div>
+<h4 class="text-2xl font-bold text-primary mb-4 font-headline">Strategi Digital</h4>
+<p class="text-on-surface-variant leading-relaxed mb-8">Transformasi bisnis Anda melalui analisis data yang mendalam dan rencana pertumbuhan digital yang agresif.</p>
+<ul class="space-y-3">
+<li class="flex items-center gap-3 text-sm font-medium text-slate-500">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Brand Transformation
+                        </li>
+<li class="flex items-center gap-3 text-sm font-medium text-slate-500">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Growth Hacking
+                        </li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Portofolio: Editorial Grid -->
+<section class="py-32 px-8 bg-surface-container-lowest" id="portofolio">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-end gap-8 mb-16">
+<div class="max-w-2xl">
+<h2 class="text-sm font-bold text-primary uppercase tracking-[0.3em] mb-4">Karya Terpilih</h2>
+<h3 class="text-5xl font-black font-headline text-primary leading-tight">Eksplorasi Kreativitas &amp; Teknologi</h3>
+</div>
+<button class="px-8 py-4 rounded-xl border border-outline-variant font-bold text-primary hover:bg-surface-container transition-colors">
+                    Semua Proyek
+                </button>
+</div>
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Large Project -->
+<div class="md:col-span-8 group cursor-pointer">
+<div class="relative aspect-[16/9] rounded-xl overflow-hidden bg-slate-200">
+<img alt="Data Visualisation" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Futuristic data visualization dashboard on a large curved monitor in a dark minimalist room with neon accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYGeakNpadU0CjaUUy0crwexShfGfIMNMcmjegrLXRHy2VernIagp2UQgKFyNFd_qzfUXIJOnE-qs989_IWnUvd4ISMsWf7Dad7nP7Z4Wci3SGk5qWXBu0Y_AwQf72G3tFV_-4FMB0gOAr4A9QW48ahn2ziXhgobqsgiH8VNVuvAIT_luVe0-in3jIGokPg3jURSIrqQbLfdqy2IuteJjmT-e3e67ftW9dSrF1QZJzsN0w38FNTE6ikNlkbK9D_Rbcjj51AudY8Yo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-12">
+<span class="text-tertiary-fixed font-bold uppercase tracking-widest text-sm mb-2">Fintech Solution</span>
+<h4 class="text-3xl font-black text-white font-headline">Nexus Dashboard</h4>
+</div>
+</div>
+</div>
+<!-- Side Project -->
+<div class="md:col-span-4 group cursor-pointer">
+<div class="relative aspect-square rounded-xl overflow-hidden bg-slate-200">
+<img alt="Luxury Retail" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="High-end fashion retail interface design showcased on a sleek smartphone against a soft beige background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCy54Y7YyqT261JI8htLH9ieFRBbbkXyYESeLsS0mUAP0aZajHIAHQh01o3F4YkoCzobDL2XpJM9nLCmWPNmEVU4kUImLlSJs-HzTyybCxBqnGqIWrDfl_MTIU2FvSTYf3Dq41FwnJkluoch2BJz7m4rChM1dn6tvh9ji97Eci-bVPiyY8rStRY-h1xjqMNBwBsP7QqtBWzfr4nnrdE3bgXfUTsufOQRR2V_vShJEdzeROp8_-GmMOWgHibpUgu3X53DBTu_P7LdrE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-12">
+<span class="text-secondary-fixed font-bold uppercase tracking-widest text-sm mb-2">E-commerce</span>
+<h4 class="text-2xl font-black text-white font-headline">Aura Boutique</h4>
+</div>
+</div>
+</div>
+<!-- Three Columns -->
+<div class="md:col-span-4 group cursor-pointer">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden bg-slate-200">
+<img alt="App Design" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Minimalist mobile application UI for wellness tracking with clean typography and soft pastel color palette" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3lVMjyGtyGNCsMa0pgcxs3xLsG4ccMArUk7ruri2zE6jqCNXdqxzSUfQBtT3nWYJzeahW-PbNjk_94BwdBDkaCZdDP9sr3u75Yc-toeYJWJ8MAg0egiMdT7u74jXjvM9r0Isn5vdxu9G_Htxf4tlG6DkVpJEcY9yoRsnpc3U0r9rqb4IgBzT0AZpj68Onh9IEnlG8kRBCJjMAB4FWL3_z1gyoD290zHdhdZtoLwuI44-KYYJ50FTZGndERU3pr93zTI2N59TC5BQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
+<span class="text-tertiary-fixed font-bold uppercase tracking-widest text-xs mb-2">Healthcare</span>
+<h4 class="text-xl font-black text-white font-headline">Zenith App</h4>
+</div>
+</div>
+</div>
+<div class="md:col-span-8 group cursor-pointer">
+<div class="relative aspect-[16/7] rounded-xl overflow-hidden bg-slate-200">
+<img alt="Corporate Tech" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close-up of high-tech server hardware and networking equipment in a modern data center with blue ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIqEWdeQ7JDY3rpNtjxrNQ4mjAZTjZGj93Y8-1gZ07PvHnLbiWtivEquufhIGxIEHDU9Ft_q4AWTrMlnXfGqggVJ1fZ4sb1OxFyjaYobWvHLDRrQN-L-1r2w1D7sr9rilLWBFEnEFGuowoOCpzpyYPR8XTVY-pdkRv0NucAivYaHDo06Vt-pMFqPsLlk2MyYnbH-NZ171q-Pt4WAsPHG-pIqSka8qTMyQ3U-QZr4h141jlQVlqQbl-SWpgIAiQi-i0H0pKZXE8wd8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-12">
+<span class="text-secondary-fixed font-bold uppercase tracking-widest text-sm mb-2">Cloud Infrastructure</span>
+<h4 class="text-3xl font-black text-white font-headline">SkyBridge Cloud</h4>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Kontak: Stationery Style -->
+<section class="py-32 px-8 bg-surface-container-low" id="kontak">
+<div class="max-w-7xl mx-auto">
+<div class="grid lg:grid-cols-2 gap-24 items-start">
+<div>
+<h2 class="text-sm font-bold text-secondary uppercase tracking-[0.3em] mb-4">Mulai Proyek</h2>
+<h3 class="text-5xl font-black font-headline text-primary mb-8 leading-tight">Mari Bicara Tentang <br/> Ide Besar Anda</h3>
+<p class="text-xl text-on-surface-variant mb-12 leading-relaxed">Punya visi untuk proyek berikutnya? Tim kami siap membantu Anda mewujudkannya menjadi realitas digital.</p>
+<div class="space-y-10">
+<div class="flex items-start gap-6">
+<div class="w-12 h-12 bg-white rounded-full shadow-sm flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="mail">mail</span>
+</div>
+<div>
+<h4 class="text-sm uppercase font-bold tracking-widest text-slate-400 mb-1">Email</h4>
+<p class="text-xl font-bold text-primary">hello@digitalatelier.id</p>
+</div>
+</div>
+<div class="flex items-start gap-6">
+<div class="w-12 h-12 bg-white rounded-full shadow-sm flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+</div>
+<div>
+<h4 class="text-sm uppercase font-bold tracking-widest text-slate-400 mb-1">Kantor</h4>
+<p class="text-xl font-bold text-primary">SCBD, Sudirman Jakarta, Indonesia</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-12 rounded-[2rem] shadow-xl border border-outline-variant/20">
+<form class="space-y-8">
+<div class="space-y-2">
+<label class="text-xs uppercase font-bold tracking-widest text-primary/60">Nama Lengkap</label>
+<input class="w-full bg-surface-container-high border-none rounded-xl py-4 px-6 focus:bg-surface-container-lowest focus:ring-0 border-b-2 border-transparent focus:border-primary transition-all" placeholder="Masukkan nama Anda" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs uppercase font-bold tracking-widest text-primary/60">Alamat Email</label>
+<input class="w-full bg-surface-container-high border-none rounded-xl py-4 px-6 focus:bg-surface-container-lowest focus:ring-0 border-b-2 border-transparent focus:border-primary transition-all" placeholder="nama@perusahaan.com" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs uppercase font-bold tracking-widest text-primary/60">Pesan</label>
+<textarea class="w-full bg-surface-container-high border-none rounded-xl py-4 px-6 focus:bg-surface-container-lowest focus:ring-0 border-b-2 border-transparent focus:border-primary transition-all" placeholder="Ceritakan proyek Anda..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-white py-5 rounded-xl font-bold text-lg hover:bg-primary-container transition-colors shadow-lg" type="submit">
+                                Kirim Pesan Sekarang
+                            </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 py-20 px-8">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-20">
+<div class="lg:col-span-1">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-blue-900 text-2xl" data-icon="architecture">architecture</span>
+<span class="text-lg font-bold text-blue-900 tracking-tighter uppercase font-headline">Digital Atelier</span>
+</div>
+<p class="text-slate-500 text-sm leading-relaxed mb-6">
+                        Studio inovasi kreatif yang mengkhususkan diri dalam membangun pengalaman digital mewah untuk brand masa depan.
+                    </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-white shadow-sm flex items-center justify-center text-slate-400 hover:text-secondary transition-colors" href="#">
+<span class="material-symbols-outlined text-sm" data-icon="public">public</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-white shadow-sm flex items-center justify-center text-slate-400 hover:text-secondary transition-colors" href="#">
+<span class="material-symbols-outlined text-sm" data-icon="alternate_email">alternate_email</span>
+</a>
+</div>
+</div>
+<div>
+<h5 class="text-blue-900 font-bold mb-6 font-headline uppercase tracking-wider text-sm">Halaman</h5>
+<ul class="space-y-4 text-sm">
+<li><a class="text-slate-500 hover:text-secondary transition-colors" href="#">Beranda</a></li>
+<li><a class="text-slate-500 hover:text-secondary transition-colors" href="#tentang">Tentang Kami</a></li>
+<li><a class="text-slate-500 hover:text-secondary transition-colors" href="#layanan">Layanan</a></li>
+<li><a class="text-slate-500 hover:text-secondary transition-colors" href="#portofolio">Portofolio</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-blue-900 font-bold mb-6 font-headline uppercase tracking-wider text-sm">Legal</h5>
+<ul class="space-y-4 text-sm">
+<li><a class="text-slate-500 hover:text-secondary transition-colors" href="#">Kebijakan Privasi</a></li>
+<li><a class="text-slate-500 hover:text-secondary transition-colors" href="#">Syarat &amp; Ketentuan</a></li>
+<li><a class="text-slate-500 hover:text-secondary transition-colors" href="#">Kebijakan Cookie</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-blue-900 font-bold mb-6 font-headline uppercase tracking-wider text-sm">Berlangganan</h5>
+<p class="text-slate-500 text-sm mb-4">Dapatkan wawasan mingguan tentang tren desain dan teknologi digital.</p>
+<div class="relative">
+<input class="w-full bg-white border-none rounded-lg py-3 px-4 pr-12 focus:ring-1 focus:ring-secondary text-sm" placeholder="Alamat Email" type="email"/>
+<button class="absolute right-2 top-1/2 -translate-y-1/2 text-secondary hover:translate-x-1 transition-transform">
+<span class="material-symbols-outlined" data-icon="send">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="pt-8 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-400 uppercase tracking-widest font-bold">
+<div>© 2026 Digital Atelier. Semua Hak Dilindungi.</div>
+<div class="flex gap-8">
+<span>Jakarta</span>
+<span>Singapura</span>
+<span>London</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
